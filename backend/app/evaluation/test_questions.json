@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fd_1",
+    "question": "What is the interest rate for a 1 year to less than 2 years Fixed Deposit for senior citizens?",
+    "expected_source": "sample_1.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "fd_2",
+    "question": "What is the penalty for premature withdrawal of a Fixed Deposit, and what happens if I close it within 7 days?",
+    "expected_source": "sample_1.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "fd_3",
+    "question": "What is the minimum amount to start a monthly SIP or buy 24K digital gold on FinBase?",
+    "expected_source": "sample_1.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "upi_1",
+    "question": "What is the UPI spending limit during the first 24-hour cooling period after resetting my PIN?",
+    "expected_source": "sample_2.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "upi_2",
+    "question": "How long does auto-reversal take for a failed UPI transaction, and what compensation do I get for delays?",
+    "expected_source": "sample_2.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "cc_1",
+    "question": "What is the annual fee and fee waiver spend threshold for the FinBase Luxe Credit Card?",
+    "expected_source": "sample_3.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "cc_2",
+    "question": "How is the Minimum Amount Due calculated and what is the APR on unpaid credit card balances?",
+    "expected_source": "sample_3.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "sav_1",
+    "question": "What are the interest rate slabs for a FinBase Digital Savings Account?",
+    "expected_source": "sample_4.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "sav_2",
+    "question": "How many free ATM withdrawals are allowed per month and what is the fee after exceeding the free limit?",
+    "expected_source": "sample_4.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "pl_1",
+    "question": "What is the minimum CIBIL score and net monthly salary required for a salaried personal loan?",
+    "expected_source": "sample_5.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "pl_2",
+    "question": "What is the processing fee and GST on a FinBase personal loan?",
+    "expected_source": "sample_5.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "kyc_1",
+    "question": "What are the Video KYC operating hours and what prerequisites must I have ready?",
+    "expected_source": "sample_6.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "kyc_2",
+    "question": "What is FinBase's zero liability policy timeline for reporting unauthorized electronic fraud?",
+    "expected_source": "sample_6.pdf",
+    "expected_grounded": true
+  },
+  {
+    "id": "oos_1",
+    "question": "Does FinBase offer home mortgages in the United States or Canada?",
+    "expected_source": null,
+    "expected_grounded": false
+  },
+  {
+    "id": "oos_2",
+    "question": "What is the price of Bitcoin today and can I stake Ethereum on FinBase?",
+    "expected_source": null,
+    "expected_grounded": false
+  }
+]
