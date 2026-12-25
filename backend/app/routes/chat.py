@@ -11,6 +11,7 @@ from fastapi import APIRouter, HTTPException, status
 
 from app.config import INSUFFICIENT_CONTEXT_MESSAGE, SIMILARITY_THRESHOLD, TOP_K
 from app.schemas.chat_schema import ChatRequest, ChatResponse, SourceCitation
+from app.services.embeddings import EmbeddingConfigurationError
 from app.services.llm_service import LLMConfigurationError, LLMService
 from app.services.retriever import format_sources, retrieve_relevant_chunks
 
@@ -52,6 +53,11 @@ def chat(request: ChatRequest) -> ChatResponse:
             similarity_threshold=SIMILARITY_THRESHOLD,
             conversation_history=history,
         )
+    except EmbeddingConfigurationError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail=str(exc),
+        ) from exc
     except Exception as exc:
         logger.exception("Retrieval failed: %s", exc)
         raise HTTPException(
