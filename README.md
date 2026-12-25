@@ -2,8 +2,8 @@
 
 An end-to-end **Retrieval-Augmented Generation (RAG)** customer support assistant for FinBase digital banking products. Every answer is strictly grounded in 6 official FinBase policy PDFs stored in ChromaDB, cites actual retrieved document metadata (`source`, `section`, `page`, `similarity_score`, and snippet), supports multi-turn follow-up questions, and safely declines out-of-scope queries instead of hallucinating financial facts.
 
-- **Live App URL:** `[PLACEHOLDER — Add deployed Vercel/Netlify URL here]`
-- **5-Minute Demo Video URL:** `[PLACEHOLDER — Add Loom/YouTube/Drive demo video link here]`
+- **Live App URL:** `https://finbase-customer-support-assistant.vercel.app`
+- **5-Minute Demo Video URL:** `https://drive.google.com/file/d/112wIRX8TPO6D4ozAf9e5rconO3e-A9Ci/view?usp=sharing`
 
 ---
 
